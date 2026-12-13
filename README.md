@@ -6,7 +6,7 @@
 
 I enjoy learning new technologies and building practical projects. I’m currently working on **[AIMS](https://github.com/MartialbutDev/AIMS)** and learning **React**.
 
-[GitHub Profile](https://github.com/aimjay31) · [Email](mailto:lopez.maikent.jeorge0531@gmail.com)
+[GitHub Profile](https://github.com/aimjay31) · [Email](lopez.maikent.jeorge0531@gmail.com)
 
 <img src="https://komarev.com/ghpvc/?username=aimjay31&label=Profile%20views&color=2563EB&style=flat" alt="Profile views" />
 
